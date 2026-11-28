@@ -136,20 +136,20 @@ button, input, textarea, select { font: inherit; }
   opacity: 0.95;
 }
 
-.channel-banner {
+.flag-banner-wrap {
+  width: 100%;
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.flag-banner {
   display: block;
   width: 100%;
+  max-height: 260px;
   height: auto;
   object-fit: contain;
-  background: var(--blue);
-}
-.banner-caption {
-  margin: 0;
-  padding: 0.45rem 1.25rem 0.7rem;
-  background: var(--navy);
-  color: var(--white);
-  font-size: 1rem;
-  text-align: center;
+  object-position: center;
 }
 
 .hero {
