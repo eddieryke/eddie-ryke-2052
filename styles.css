@@ -276,8 +276,6 @@ button, input, textarea, select { font: inherit; }
   gap: 1.25rem;
 }
 .video-grid, .post-grid, .merch-grid { grid-template-columns: repeat(2, 1fr); }
-.upcoming-one { grid-template-columns: minmax(0, 28rem); justify-content: center; }
-
 .book-grid { grid-template-columns: repeat(2, 1fr); }
 .video-cta, .center-cta { text-align: center; margin: 0 0 1.6rem; }
 
